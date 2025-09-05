@@ -1,0 +1,140 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f2f6ff;
+    margin: 0;
+    padding: 0;
+    color: #222;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #4a90e2, #50c9ce);
+    color: white;
+    border-bottom: 5px solid #2c3e50;
+    animation: slideDown 1.2s ease-out;
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-100px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+section {
+    padding: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.3);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    margin: 10px 0;
+    color: #2c3e50;
+}
+
+.card .fecha {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 15px;
+    color: #444;
+}
+
+.card .link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #4a90e2;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.card .link:hover {
+    color: #1b4f72;
+    text-decoration: underline;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+    background: linear-gradient(135deg, #50c9ce, #4a90e2);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    animation: slideUp 1.5s ease-out;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(100px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+button {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+    transition: background 0.4s ease, transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #1b4f72;
+    transform: scale(1.1);
+}

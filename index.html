@@ -1,25 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Noticias Tecnológicas</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>1</h1>
-    <h1>2</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    <h1>1</h1>
-    
+    <header>
+        <h1>Últimas Noticias Tecnológicas</h1>
+        <p>Innovación, avances y tendencias del mundo digital</p>
+    </header>
+
+    <section class="noticias">
+        <div class="cards">
+            <!-- Noticia 1 -->
+            <div class="card">
+                <a href="https://www.apple.com/newsroom/" target="_blank">
+                    <img src="https://www.apple.com/newsroom/images/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/article/Apple-iPhone-15-Pro-lineup-hero-230912_Full-Bleed-Image.jpg.large.jpg" alt="Apple iPhone">
+                </a>
+                <h3>Apple presenta el nuevo iPhone</h3>
+                <p class="fecha">Publicado: 2 de septiembre de 2025</p>
+                <p>El nuevo iPhone llega con mejoras en cámara, inteligencia artificial y batería, marcando un antes y un después en los smartphones.</p>
+                <a class="link" href="https://www.apple.com/newsroom/" target="_blank">Ver fuente oficial</a>
+            </div>
+
+            <!-- Noticia 2 -->
+            <div class="card">
+                <a href="https://blog.google/" target="_blank">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0IbtQ6EmhVgIJZH2qbfEHaemaKJPMhdm84g&s" alt="Google AI">
+                </a>
+                <h3>Google anuncia avances en Inteligencia Artificial</h3>
+                <p class="fecha">Publicado: 28 de agosto de 2025</p>
+                <p>La compañía presentó un nuevo modelo de IA capaz de mejorar búsquedas, traducciones y generar contenido más natural.</p>
+                <a class="link" href="https://blog.google/" target="_blank">Ver fuente oficial</a>
+            </div>
+
+            <!-- Noticia 3 -->
+            <div class="card">
+                <a href="https://news.microsoft.com/" target="_blank">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDsNW0CvxKihYhGEylGFwqWA4SXyJOX09uGA&s" alt="Microsoft Windows">
+                </a>
+                <h3>Microsoft lanza actualización de Windows</h3>
+                <p class="fecha">Publicado: 25 de agosto de 2025</p>
+                <p>La nueva versión del sistema operativo incluye mejoras de seguridad, optimización de rendimiento y nuevas funciones colaborativas.</p>
+                <a class="link" href="https://news.microsoft.com/" target="_blank">Ver fuente oficial</a>
+            </div>
+
+            <!-- Noticia 4 -->
+            <div class="card">
+                <a href="https://www.tesla.com/blog" target="_blank">
+                    <img src="https://imagenes.elpais.com/resizer/v2/RNQ73GKTK5DT5HYF5JFU7HTFK4?auth=62eaec2ff529d9e7193b4c8ae809b29614d0dbbb0ebc51f85f26778b920843db&width=1960&height=1470&smart=true" alt="Tesla Auto">
+                </a>
+                <h3>Tesla revoluciona con nuevo modelo eléctrico</h3>
+                <p class="fecha">Publicado: 20 de agosto de 2025</p>
+                <p>El vehículo promete mayor autonomía, conducción autónoma avanzada y un diseño futurista que redefine la movilidad.</p>
+                <a class="link" href="https://www.tesla.com/blog" target="_blank">Ver fuente oficial</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Noticias Tecnológicas | Desarrollado por Orlando</p>
+        <button id="btnInfo">Más información</button>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
